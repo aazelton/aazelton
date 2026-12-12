@@ -9,7 +9,7 @@ I build and test deterministic-first clinical decision support: code owns every 
 
 | Project | What it is |
 | --- | --- |
-| [EdgeCDSS Pocket](https://github.com/AI-in-Austere-Medicine-Project/edgecdss-pocket) v1.1 | Wearable voice dose assistant. Fixed vocabulary, read-back and confirm, clinician-signed doses, no language model. [Try it](https://cdss.arcanekg.com/pocket) |
+| [EdgeCDSS Pocket](https://github.com/AI-in-Austere-Medicine-Project/edgecdss-pocket) v2.0 | Wearable voice dose assistant. Fixed vocabulary, read-back and confirm, clinician-signed doses, no language model. [Try it](https://cdss.arcanekg.com/pocket) |
 | [EdgeCDSS](https://github.com/AI-in-Austere-Medicine-Project/pi-cloud-cdss) v5.1.0 | Offline guideline search and dose support on an NVIDIA Jetson. 89 Joint Trauma System guidelines, an on-device model, every dose signed and checked by code. [Portal](https://cdss.arcanekg.com) |
 
 ## What I do
