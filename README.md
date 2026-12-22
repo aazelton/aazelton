@@ -1,63 +1,64 @@
 # Andrew Azelton
 **Clinical AI for austere and operational medicine**
 
-I build and test deterministic-first clinical decision support: code owns every dose, check and safety gate, and AI handles only language. It runs offline on hardware you can carry. Everything is published, including what fails.
+I build and test clinical decision support that works offline, from a wearable dose assistant to a guideline reference. Doses come only from clinician-signed content, never from a language model. Methods, results and known limitations are published.
 
-[AI-AMP](https://ai-in-austere-medicine-project.github.io) · [Substack](https://aiamp.substack.com) · [LinkedIn](https://www.linkedin.com/in/andrew-azelton)
+[EdgeCDSS](https://cdss.arcanekg.com) · [AI-AMP](https://ai-in-austere-medicine-project.github.io) · [Substack](https://aiamp.substack.com) · [LinkedIn](https://www.linkedin.com/in/andrew-azelton)
 
 ## Current work
 
 | Project | What it is |
 | --- | --- |
-| [EdgeCDSS Pocket](https://github.com/AI-in-Austere-Medicine-Project/edgecdss-pocket) v2.0 | Wearable voice dose assistant. Fixed vocabulary, read-back and confirm, clinician-signed doses, no language model. [Try it](https://cdss.arcanekg.com/pocket) |
-| [EdgeCDSS](https://github.com/AI-in-Austere-Medicine-Project/pi-cloud-cdss) v5.1.0 | Offline guideline search and dose support on an NVIDIA Jetson. 89 Joint Trauma System guidelines, an on-device model, every dose signed and checked by code. [Portal](https://cdss.arcanekg.com) |
+| [EdgeCDSS v6](https://github.com/AI-in-Austere-Medicine-Project/pi-cloud-cdss)<br>Research beta | Decision support for a clinician managing a patient. Life threats go to clinician-signed cards, guideline findings link to their source page, and every dose is handled by Pocket. [Try it](https://cdss.arcanekg.com) |
+| [EdgeCDSS Pocket](https://github.com/AI-in-Austere-Medicine-Project/edgecdss-pocket)<br>Released | Wearable voice dose assistant. Fixed vocabulary, read-back and confirm, clinician-signed doses, no language model. [Try it](https://cdss.arcanekg.com) |
+
+Research prototypes for simulated scenarios. Not validated for clinical use. Not for patient care.
 
 ## What I do
 
-- **Safety engineering for clinical AI.** Signed dose contracts traced to source pages, fail-closed gates, test-first fixes, and a replay of every stored answer before a change ships.
-- **On-device AI.** Local model inference, retrieval over clinical guidelines, and speech in and out, on Jetson and single-board computers.
-- **Model training and evaluation.** LoRA fine-tuning and quantization of small models, judged by clinician review, with benchmark scores as advisory. [Model card](https://huggingface.co/akaclinicalco/edgecdss-v3-research)
+- **Safety engineering for clinical AI.** Signed doses traced to source pages, checks that fail closed, test-first fixes, and a replay of stored answers before a safety change ships.
+- **On-device AI.** Local model inference, retrieval over clinical guidelines, and speech in and out, on Apple silicon, Jetson and single-board computers.
+- **Model training and evaluation.** LoRA fine-tuning and quantization of small models, judged by clinician review, with benchmark scores as advisory. [Research model card](https://huggingface.co/akaclinicalco/edgecdss-v3-research)
 - **Resilient communications.** Starlink, Iridium, HF/VHF/UHF and WireGuard mesh for intermittent links.
 
 ## Stack
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-30363D?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-30363D?style=flat-square&logo=gnubash&logoColor=white)
 
 **On-device AI**
 
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![llama.cpp](https://img.shields.io/badge/llama.cpp-30363D?style=for-the-badge)
-![MLX](https://img.shields.io/badge/-MLX-30363D?style=for-the-badge)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-30363D?style=for-the-badge)
+![llama.cpp](https://img.shields.io/badge/llama.cpp-30363D?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-30363D?style=flat-square&logo=ollama&logoColor=white)
+![MLX](https://img.shields.io/badge/MLX-30363D?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-30363D?style=flat-square)
 
 **Speech**
 
-![Whisper](https://img.shields.io/badge/-Whisper-30363D?style=for-the-badge)
-![Vosk](https://img.shields.io/badge/-Vosk-30363D?style=for-the-badge)
-![Piper](https://img.shields.io/badge/Piper-30363D?style=for-the-badge)
-![Kokoro](https://img.shields.io/badge/Kokoro-30363D?style=for-the-badge)
+![Vosk](https://img.shields.io/badge/Vosk-30363D?style=flat-square)
+![Piper](https://img.shields.io/badge/Piper-30363D?style=flat-square)
 
 **Systems and networking**
 
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![systemd](https://img.shields.io/badge/-systemd-30363D?style=for-the-badge)
-![Cloudflare Tunnel](https://img.shields.io/badge/Cloudflare_Tunnel-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white)
-![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-30363D?style=flat-square&logo=ubuntu&logoColor=white)
+![systemd](https://img.shields.io/badge/systemd-30363D?style=flat-square)
+![Cloudflare Tunnel](https://img.shields.io/badge/Cloudflare_Tunnel-30363D?style=flat-square&logo=cloudflare&logoColor=white)
+![Tailscale](https://img.shields.io/badge/Tailscale-30363D?style=flat-square&logo=tailscale&logoColor=white)
+![WireGuard](https://img.shields.io/badge/WireGuard-30363D?style=flat-square&logo=wireguard&logoColor=white)
 
 **Hardware**
 
-![Jetson Orin Nano](https://img.shields.io/badge/Jetson_Orin_Nano-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![Radxa Zero 3W](https://img.shields.io/badge/-Radxa_Zero_3W-30363D?style=for-the-badge)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![Apple silicon](https://img.shields.io/badge/Apple_silicon-30363D?style=flat-square&logo=apple&logoColor=white)
+![Jetson Orin Nano](https://img.shields.io/badge/Jetson_Orin_Nano-30363D?style=flat-square&logo=nvidia&logoColor=white)
+![Radxa Zero 3W](https://img.shields.io/badge/Radxa_Zero_3W-30363D?style=flat-square)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-30363D?style=flat-square&logo=raspberrypi&logoColor=white)
 
 ## Background
 
-Advanced Practice Paramedic · MSc Candidate · Austere & Operational Medicine.
+Advanced Practice Paramedic (BS, NRP, FP-C, WP-C) with experience in critical care transport, special operations and clinical education.
 
-Thesis work focused on AI implementation in austere and resource-limited environments.
+MSc candidate in Austere Critical Care, College of Remote and Offshore Medicine Foundation. Thesis on artificial intelligence for diagnostic accuracy and clinical decision-making in austere medical environments.
 
-Lead in the dirt!
+Core committee member, Wilderness Medical Society AI Committee.
